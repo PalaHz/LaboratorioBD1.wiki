@@ -1,4 +1,3 @@
-# **Laboratorio 2_1:**
 ### **Grupo:** Triple P
 ### **Integrantes:**
 * Bryan Pilco
