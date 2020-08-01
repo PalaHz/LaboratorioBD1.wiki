@@ -11,3 +11,8 @@ Se busca levantar un registro de todas las personas que han sido afectas durante
 El fin del registro es facilitar a las personas que quieran apoyar económicamente o con contrato de servicios a las personas afectadas, de manera que puedan encontrar fácilmente el contacto para realizar donaciones o buscar servicios que puedan contratar de las personas en la base de datos. 
 ## Un diagrama que complemente la propuesta. 
 ### Diagrama Relacional para el proyecto propuesto: 
+![DiagramaRelacional](https://github.com/PalaHz/LaboratorioBD1/blob/master/Diagrama%20Relacional.JPG?raw=true)
+### Diccionario de datos: 
+![](https://github.com/PalaHz/LaboratorioBD1/blob/master/Diccionario%20de%20datos.JPG?raw=true)
+## Esquema de base de datos distribuida:
+![EsquemaBDD](https://github.com/PalaHz/LaboratorioBD1/blob/master/EsquemaBDD.jpg?raw=true)
