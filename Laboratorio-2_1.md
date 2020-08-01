@@ -14,4 +14,10 @@ El fin del registro es facilitar a las personas que quieran apoyar económicamen
 ### Diccionario de datos: 
 ![](https://github.com/PalaHz/LaboratorioBD1/blob/master/Diccionario%20de%20datos.JPG?raw=true)
 ## Esquema de base de datos distribuida:
+En primer lugar es necesario establecer si es necesaria la replicación o fragmentación dependiendo de la información de las tablas o la importancia de los datos. por lo que se realizó la siguiente tabla, donde se establece la justificación:
+
+![](https://github.com/PalaHz/LaboratorioBD1/blob/master/Tabla%20Fragmentacion%20Rep.JPG?raw=true)
+
+Para poder idear una base de datos distribuida en base al proyecto propuesto, se consideró un modelo donde cada nodo propuesto sería una ciudad distinta, por lo cual se distribuirían los datos entre las diferentes ciudades.
+
 ![EsquemaBDD](https://github.com/PalaHz/LaboratorioBD1/blob/master/EsquemaBDD.jpg?raw=true)
